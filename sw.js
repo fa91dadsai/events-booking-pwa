@@ -3,10 +3,10 @@
 importScripts('./sw-policy.js');
 const { SHELL_FILES, cacheStrategy, isStorable } = self.EB_SW_POLICY;
 // The build replaces the placeholders: a hash of every built file, and the list of built /assets/ files.
-const BUILD_ID = '5a9466b9c13c';
+const BUILD_ID = 'dbd633a706fe';
 const CACHE_PREFIX = 'events-booking-shell-';
 const CACHE = `${CACHE_PREFIX}${BUILD_ID}`;
-const BUILT_ASSETS = ["./assets/App-DzF0H3Cc.js", "./assets/GuestImportSection-Bsf8pmmy.css", "./assets/PlatformRoot-DdV-Kofc.js", "./assets/api-client-AoPYo8KF.js", "./assets/bookingEdit-nnQIi9uI.js", "./assets/bookingView-BKcinVWH.js", "./assets/config-CNy9lUXc.js", "./assets/index-BTzCvJ-N.js", "./assets/index-Cimb8p3A.css", "./assets/inviteFlow-Dgfev2oh.js", "./assets/logo-DT9pQDao.js", "./assets/pdfMeasure-mpPk9LlX.js", "./assets/pdfPages-BuHHLliI.js", "./assets/pdf_export-BSzWCXgh.js", "./assets/pdf_template_schemas-BrCNZ2X0.js", "./assets/rolldown-runtime-aKtaBQYM.js", "./assets/typeof-B5XbjTb1.js", "./assets/units-CYYC-gaI.js", "./assets/vendor-dexie-CaEXagPP.js", "./assets/vendor-supabase-B9nbruCH.js", "./assets/xlsx-DgBgAwEM.js"];
+const BUILT_ASSETS = ["./assets/App-DwW0IrhB.js", "./assets/GuestImportSection-Bsf8pmmy.css", "./assets/PlatformRoot-BNRDV0GN.js", "./assets/api-client-DYgKIq-x.js", "./assets/bookingEdit-PRedAm3w.js", "./assets/bookingView-DFh3CaxA.js", "./assets/config-CNy9lUXc.js", "./assets/index-BfV21F4s.js", "./assets/index-BzM6l0HV.css", "./assets/inviteFlow-CKYhjGLT.js", "./assets/logo-CxLntE3L.js", "./assets/pdfMeasure-mpPk9LlX.js", "./assets/pdfPages-BuHHLliI.js", "./assets/pdf_export-BSzWCXgh.js", "./assets/pdf_template_schemas-BrCNZ2X0.js", "./assets/rolldown-runtime-aKtaBQYM.js", "./assets/typeof-B5XbjTb1.js", "./assets/units-CYYC-gaI.js", "./assets/vendor-dexie-CaEXagPP.js", "./assets/vendor-supabase-B9nbruCH.js", "./assets/xlsx-CHZDKee5.js"];
 // Without every one of these the app cannot start offline, so a failed fetch fails the install.
 const REQUIRED = ['./', './index.html', './sw-policy.js', ...BUILT_ASSETS];
 const OPTIONAL = SHELL_FILES.map((file) => `./${file}`);
