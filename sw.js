@@ -3,10 +3,10 @@
 importScripts('./sw-policy.js');
 const { SHELL_FILES, cacheStrategy, isStorable } = self.EB_SW_POLICY;
 // The build replaces the placeholders: a hash of every built file, and the list of built /assets/ files.
-const BUILD_ID = 'ecdeca6cf40c';
+const BUILD_ID = '910b8a032c49';
 const CACHE_PREFIX = 'events-booking-shell-';
 const CACHE = `${CACHE_PREFIX}${BUILD_ID}`;
-const BUILT_ASSETS = ["./assets/App-ECCjpfQE.js", "./assets/GuestImportSection-Bsf8pmmy.css", "./assets/PlatformRoot-DcC1xUrs.js", "./assets/api-client-BV6phN1R.js", "./assets/bookingEdit-BL-ZBtzp.js", "./assets/bookingView-DTZPFkp3.js", "./assets/config-CNy9lUXc.js", "./assets/index-BCjNL5GQ.js", "./assets/index-CvpsmAPy.css", "./assets/inviteFlow-k-m9d5iw.js", "./assets/logo-uHFmx79O.js", "./assets/pdfMeasure-mpPk9LlX.js", "./assets/pdfPages-BuHHLliI.js", "./assets/pdf_export-BSzWCXgh.js", "./assets/pdf_template_schemas-BrCNZ2X0.js", "./assets/rolldown-runtime-aKtaBQYM.js", "./assets/typeof-B5XbjTb1.js", "./assets/units-CYYC-gaI.js", "./assets/vendor-dexie-CaEXagPP.js", "./assets/vendor-supabase-B9nbruCH.js", "./assets/xlsx-DJVph00c.js"];
+const BUILT_ASSETS = ["./assets/App-Csu4iV_w.js", "./assets/GuestImportSection-Bsf8pmmy.css", "./assets/PlatformRoot-DHmXSbS8.js", "./assets/api-client-OLbwIhUM.js", "./assets/bookingEdit-BFmnCeFz.js", "./assets/bookingView-DvX57xBe.js", "./assets/config-CNy9lUXc.js", "./assets/index-CdCf4Tog.js", "./assets/index-DYO74gWC.css", "./assets/inviteFlow-BujQYTGD.js", "./assets/logo-CC0vBkOk.js", "./assets/pdfMeasure-mpPk9LlX.js", "./assets/pdfPages-BuHHLliI.js", "./assets/pdf_export-BSzWCXgh.js", "./assets/rolldown-runtime-aKtaBQYM.js", "./assets/typeof-B5XbjTb1.js", "./assets/units-CYYC-gaI.js", "./assets/vendor-dexie-CaEXagPP.js", "./assets/vendor-supabase-B9nbruCH.js", "./assets/xlsx-7FkJEMq_.js"];
 // Without every one of these the app cannot start offline, so a failed fetch fails the install.
 const REQUIRED = ['./', './index.html', './sw-policy.js', ...BUILT_ASSETS];
 const OPTIONAL = SHELL_FILES.map((file) => `./${file}`);
