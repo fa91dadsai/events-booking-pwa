@@ -3,10 +3,10 @@
 importScripts('./sw-policy.js');
 const { SHELL_FILES, cacheStrategy, isStorable } = self.EB_SW_POLICY;
 // The build replaces the placeholders: a hash of every built file, and the list of built /assets/ files.
-const BUILD_ID = '83f2ddafc78d';
+const BUILD_ID = '7d1288facee3';
 const CACHE_PREFIX = 'events-booking-shell-';
 const CACHE = `${CACHE_PREFIX}${BUILD_ID}`;
-const BUILT_ASSETS = ["./assets/App-DHdutN-A.js", "./assets/GuestImportSection-Bsf8pmmy.css", "./assets/PlatformRoot-DM_wRKUy.js", "./assets/api-client-olP3iX65.js", "./assets/bookingEdit-Bv7G9FJe.js", "./assets/bookingView-CVSmwvD7.js", "./assets/config-CNy9lUXc.js", "./assets/index-ChUKB22J.js", "./assets/index-DJY8e30T.css", "./assets/inviteFlow-2mozTiAq.js", "./assets/logo-DxmbO3UO.js", "./assets/pdfMeasure-mpPk9LlX.js", "./assets/pdfPages-BuHHLliI.js", "./assets/pdf_export-BSzWCXgh.js", "./assets/rolldown-runtime-aKtaBQYM.js", "./assets/typeof-B5XbjTb1.js", "./assets/units-CYYC-gaI.js", "./assets/vendor-dexie-CaEXagPP.js", "./assets/vendor-supabase-B9nbruCH.js", "./assets/xlsx-Cl4V5tg5.js"];
+const BUILT_ASSETS = ["./assets/App-WJSfihW9.js", "./assets/GuestImportSection-Bsf8pmmy.css", "./assets/PlatformRoot-DZtz3CUm.js", "./assets/api-client-D_oUQtZC.js", "./assets/bookingEdit-DcCEsuZx.js", "./assets/bookingView-DEvPRERx.js", "./assets/config-CNy9lUXc.js", "./assets/index-B4sS8ehF.js", "./assets/index-Dteo4xh_.css", "./assets/inviteFlow-ofOS8bHD.js", "./assets/logo-6eqxr683.js", "./assets/name_units-OtJ86sE8.js", "./assets/pdfMeasure-mpPk9LlX.js", "./assets/pdfPages-BuHHLliI.js", "./assets/pdf_export-BSzWCXgh.js", "./assets/rolldown-runtime-aKtaBQYM.js", "./assets/typeof-B5XbjTb1.js", "./assets/vendor-dexie-CaEXagPP.js", "./assets/vendor-supabase-B9nbruCH.js", "./assets/xlsx-B-hrvgYa.js"];
 // Without every one of these the app cannot start offline, so a failed fetch fails the install.
 const REQUIRED = ['./', './index.html', './sw-policy.js', ...BUILT_ASSETS];
 const OPTIONAL = SHELL_FILES.map((file) => `./${file}`);
