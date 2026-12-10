@@ -3,10 +3,10 @@
 importScripts('./sw-policy.js');
 const { SHELL_FILES, cacheStrategy, isStorable } = self.EB_SW_POLICY;
 // The build replaces the placeholders: a hash of every built file, and the list of built /assets/ files.
-const BUILD_ID = '262523391272';
+const BUILD_ID = '126a1a171a9d';
 const CACHE_PREFIX = 'events-booking-shell-';
 const CACHE = `${CACHE_PREFIX}${BUILD_ID}`;
-const BUILT_ASSETS = ["./assets/App-BdJgj9Pn.js", "./assets/GuestImportSection-Bsf8pmmy.css", "./assets/PlatformRoot-BsR8eWRk.js", "./assets/api-client-C45bo-JW.js", "./assets/bookingView-BUv63V6h.js", "./assets/config-CNy9lUXc.js", "./assets/index-BXZn5Ht2.css", "./assets/index-vnbeAMt-.js", "./assets/inviteFlow-4jY-nqWf.js", "./assets/logo-2VKkD_B4.js", "./assets/name_units-OtJ86sE8.js", "./assets/pdfMeasure-DfQGP2tR.js", "./assets/pdfPages-BmZpjzCK.js", "./assets/pdf_export-BSzWCXgh.js", "./assets/rolldown-runtime-aKtaBQYM.js", "./assets/typeof-B5XbjTb1.js", "./assets/unsavedGuard-B7QSayjx.js", "./assets/vendor-dexie-CaEXagPP.js", "./assets/vendor-supabase-B9nbruCH.js", "./assets/xlsx-Bhk0nWej.js"];
+const BUILT_ASSETS = ["./assets/App-CzkA96S5.js", "./assets/GuestImportSection-Bsf8pmmy.css", "./assets/PlatformRoot-nxQ9hvhn.js", "./assets/api-client-C45bo-JW.js", "./assets/bookingView-BUv63V6h.js", "./assets/config-CNy9lUXc.js", "./assets/index-B1mfmHJ1.js", "./assets/index-BO8vKOfl.css", "./assets/inviteFlow-4jY-nqWf.js", "./assets/logo-2VKkD_B4.js", "./assets/name_units-OtJ86sE8.js", "./assets/pdfMeasure-DfQGP2tR.js", "./assets/pdfPages-BmZpjzCK.js", "./assets/pdf_export-BSzWCXgh.js", "./assets/rolldown-runtime-aKtaBQYM.js", "./assets/typeof-B5XbjTb1.js", "./assets/unsavedGuard-6fSEyPb8.js", "./assets/vendor-dexie-CaEXagPP.js", "./assets/vendor-supabase-B9nbruCH.js", "./assets/xlsx-Bhk0nWej.js"];
 // Without every one of these the app cannot start offline, so a failed fetch fails the install.
 const REQUIRED = ['./', './index.html', './sw-policy.js', ...BUILT_ASSETS];
 const OPTIONAL = SHELL_FILES.map((file) => `./${file}`);
