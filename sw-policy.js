@@ -31,5 +31,21 @@
     return response.status === 200 && response.type === 'basic';
   }
 
-  root.EB_SW_POLICY = { SHELL_FILES, cacheStrategy, isStorable };
+  const EXPECTED_TYPE = { js: /javascript/i, css: /text\/css/i };
+
+  /**
+   * Whether a built /assets/ file found in an older cache of this app can be copied instead of downloaded again.
+   * `cached` is the stored response, `byteLength` the length of its decoded body, `expectedSize` the file size
+   * the build recorded, `url` the asset url. Hashed names make a same-name file the same content; the size and
+   * type checks guard against a truncated or replaced entry (for example a page served under a .js name).
+   */
+  function canReuseCachedAsset(cached, byteLength, expectedSize, url) {
+    if (!isStorable(cached) || byteLength !== expectedSize) return false;
+    const type = cached.headers.get('content-type') || '';
+    const extension = lastSegment(url).split('.').pop().toLowerCase();
+    const wanted = EXPECTED_TYPE[extension];
+    return wanted ? wanted.test(type) : !/text\/html/i.test(type);
+  }
+
+  root.EB_SW_POLICY = { SHELL_FILES, cacheStrategy, isStorable, canReuseCachedAsset };
 })(self);
